@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "daves-fixes",
+	"version": "${version}",
+	"name": "Dave's Fixes",
+	"description": "This mod is just some fixes for mojang bugs that haven't been fixed yet",
+	"authors": [
+		"Dave Akers"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/daves-fixes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.dakers.DavesFixes"
+		]
+	},
+	"mixins": [
+		"daves-fixes.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "1.21.x",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
