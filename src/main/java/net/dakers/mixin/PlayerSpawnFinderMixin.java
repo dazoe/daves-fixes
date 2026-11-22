@@ -76,7 +76,7 @@ abstract class PlayerSpawnFinderMixin {
 			int m = this.spawnSuggestion.getX() + k - this.radius;
 			int n = this.spawnSuggestion.getZ() + l - this.radius;
 			this.scheduleCandidate(m, n, i, () -> {
-				BlockPos blockPos = getOverworldRespawnPos(this.level, m, n);
+				BlockPos blockPos = getLevelRespawnPos(this.level, m, n);
 				return blockPos != null && noCollisionNoLiquid(this.level, blockPos) ? Optional.of(Vec3.atBottomCenterOf(blockPos)) : Optional.empty();
 			});
 		} else {
@@ -98,7 +98,7 @@ abstract class PlayerSpawnFinderMixin {
 	}
 
 	@Shadow
-	protected static BlockPos getOverworldRespawnPos(ServerLevel serverLevel, int i, int j) {
+	protected static BlockPos getLevelRespawnPos(ServerLevel serverLevel, int i, int j) {
 		return null;
 	}
 }
